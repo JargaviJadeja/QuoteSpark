@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:quotesparkv2/screens/onboarding/settings_screen.dart';
 import 'dashboard_screen.dart';
 import 'explore_screen.dart';
 import 'favorites_screen.dart';
@@ -164,12 +165,14 @@ class CategoriesScreen extends StatelessWidget {
               );
               break;
             case 4:
-              // Navigator.pushReplacement(
-              //   context,
-              //   MaterialPageRoute(
-              //     builder: (context) => const DashboardScreen(),
-              //   ),
-              // );
+              Navigator.pushReplacement(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const SettingsScreen(userId: 'UserId',),
+                ),
+              );
+
+
               break;
           }
         },

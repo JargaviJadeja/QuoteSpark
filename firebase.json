@@ -1,1 +1,29 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"quotesparkv2","appId":"1:650061903477:android:997a73ccfdbca95a992a3c","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"quotesparkv2","configurations":{"android":"1:650061903477:android:997a73ccfdbca95a992a3c","web":"1:650061903477:web:992c31ac078c3a8b992a3c","windows":"1:650061903477:web:f53bcc2639a924bf992a3c"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "quotesparkv2",
+          "appId": "1:650061903477:android:997a73ccfdbca95a992a3c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "quotesparkv2",
+          "configurations": {
+            "android": "1:650061903477:android:997a73ccfdbca95a992a3c",
+            "web": "1:650061903477:web:992c31ac078c3a8b992a3c",
+            "windows": "1:650061903477:web:f53bcc2639a924bf992a3c"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

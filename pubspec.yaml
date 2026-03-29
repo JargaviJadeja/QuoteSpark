@@ -67,7 +67,7 @@ flutter:
   assets:
     - assets/images/
     - assets/sounds/
-    - assets/data/QuoteSpark_200_Quotes.json
+    - assets/data/quotes.json
     - assets/images/org_logo.png
     - assets/images/developer.jpeg
     - assets/images/mentor.jpeg
