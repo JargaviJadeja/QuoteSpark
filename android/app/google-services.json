@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650061903477",
+    "project_id": "quotesparkv2",
+    "storage_bucket": "quotesparkv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650061903477:android:997a73ccfdbca95a992a3c",
+        "android_client_info": {
+          "package_name": "com.example.quotesparkv2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAew3YG9lL30u2Mu5BQc2NBwCldOKQUcPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
